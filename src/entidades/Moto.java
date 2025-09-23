@@ -11,7 +11,7 @@ public class Moto extends Veiculo {
     }
 
     public Moto(String marca, String placa, String modelo, int anoFabricacao, double preco, int cilindradas, boolean partidaEletrica) {
-        super(marca, placa, modelo, anoFabricacao, preco, 2); // Motos geralmente têm 2 rodas
+        super(marca, placa, modelo, anoFabricacao, preco, 2);
         this.cilindradas = cilindradas;
         this.partidaEletrica = partidaEletrica;
     }

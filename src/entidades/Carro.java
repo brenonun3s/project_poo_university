@@ -6,12 +6,12 @@ public class Carro extends Veiculo {
 
     public Carro() {
         super();
-        this.quantidadePortas = 4; // valor padrão
+        this.quantidadePortas = 4;
         this.arCondicionado = false;
     }
 
     public Carro(String marca, String placa, String modelo, int anoFabricacao, double preco, int quantidadePortas, boolean arCondicionado) {
-        super(marca, placa, modelo, anoFabricacao, preco, 4); // Carros sempre têm 4 rodas
+        super(marca, placa, modelo, anoFabricacao, preco, 4);
         this.quantidadePortas = quantidadePortas;
         this.arCondicionado = arCondicionado;
     }
