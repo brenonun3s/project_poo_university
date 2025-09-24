@@ -1,3 +1,4 @@
+import java.util.Locale;
 import java.util.Scanner;
 import entidades.Carro;
 import entidades.Moto;
@@ -7,6 +8,11 @@ import service.GerenciaConcessionaria;
 public class App {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        
+        //DEFININDO A LOCALIDADE PARA EUA PARA USAR O . NO MENU DE FINANCIAMENTO E DESCONTO
+        sc.useLocale(Locale.US);
+
+        
         GerenciaConcessionaria gc = new GerenciaConcessionaria();
 
         int opcao;
@@ -107,7 +113,6 @@ public class App {
                     Veiculo vFin = gc.buscarVeiculo(placaF);
                     if (vFin != null) {
                         System.out.println("Digite a taxa de financiamento (ex: 0.15 para 15%): ");
-                        sc.nextLine();
                         double taxa = sc.nextDouble();
                         double valor = vFin.calcularVendaFinanciamento(taxa);
                         System.out.println("Valor do financiamento: R$ " + valor);

@@ -50,6 +50,7 @@ public class Carro extends Veiculo {
         return getPreco() * (1 - desconto);
     }
 
+    // PEGA O VALOR DIGITADO PELO USUÁRIO E CONVERTE PARA PERCENTUAL
     @Override
     public double calcularVendaFinanciamento(double taxa) {
         return getPreco() * (1 + taxa);

@@ -45,11 +45,13 @@ public class Moto extends Veiculo {
         System.out.println("Quantidade de Rodas: " + getQuantidadeRodas());
     }
 
+    // PEGA O VALOR DIGITADO PELO USUÁRIO E CONVERTE PARA PERCENTUAL
     @Override
     public double calcularValorVenda(double desconto) {
         return getPreco() * (1 - desconto);
     }
 
+    // PEGA O VALOR DIGITADO PELO USUÁRIO E CONVERTE PARA PERCENTUAL
     @Override
     public double calcularVendaFinanciamento(double taxa) {
         return getPreco() * (1 + taxa);
